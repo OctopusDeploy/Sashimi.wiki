@@ -1,5 +1,5 @@
 - [Home](Home)
-- [Getting Started](Getting Started)
+- [Getting Started](/Getting Started)
 - Extending the data model
     - [Account Types](Account Types)
     - [Deployment Target Types](Deployment Target Types)
