@@ -5,3 +5,4 @@
     - [Deployment Target Types](Deployment-Target-Types)
     - [Feed Types](Feed-Types)
 - [Custom Endpoints](Custom-Endpoints)
+- [Action Handlers](Action-Handlers)
