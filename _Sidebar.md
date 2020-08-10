@@ -6,3 +6,6 @@
     - [Feed Types](Feed-Types)
 - [Custom Endpoints](Custom-Endpoints)
 - [Action Handlers](Action-Handlers)
+- Code repositories
+    - [Folder Structure](Folder-Structure)
+    - [TeamCity Template](TeamCity-Template)
