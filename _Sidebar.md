@@ -4,3 +4,4 @@
     - [Account Types](Account-Types)
     - [Deployment Target Types](Deployment-Target-Types)
     - [Feed Types](Feed-Types)
+- [Custom Endpoints](Custom-Endpoints)
