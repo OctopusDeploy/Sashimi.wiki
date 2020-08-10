@@ -9,4 +9,4 @@ Some examples of Sashimi flavours are
 
 Each of these flavours lives in its own GitHub repository, always named with the `Sashimi.` prefix. They are [structured in a specific way](folder structure) and there is a [TeamCity template](TeamCity Template) for building them.
 
-[Getting Started](Getting Started) with Sashimi.
+[Getting Started](Getting-Started) with Sashimi.
