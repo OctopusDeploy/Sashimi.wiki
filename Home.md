@@ -7,6 +7,6 @@ Some examples of Sashimi flavours are
 - Sashimi.AzureScripting
 - Sashimi.Terraform
 
-Each of these flavours lives in its own GitHub repository, always named with the `Sashimi.` prefix. They are [structured in a specific way](folder structure) and there is a [TeamCity template](TeamCity Template) for building them.
+Each of these flavours lives in its own GitHub repository, always named with the `Sashimi.` prefix. They are [structured in a specific way](Folder-Structure) and there is a [TeamCity template](TeamCity-Template) for building them.
 
 [Getting Started](Getting-Started) with Sashimi.
