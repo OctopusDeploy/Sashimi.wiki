@@ -18,7 +18,7 @@
     - [Feed Types](Feed-Types)
 - [Custom Endpoints](Custom-Endpoints)
 - [Action Handlers](Action-Handlers)
-- [Special Variables](Special-Variables)
+- [Well Known Variables](Well-Known-Variables)
 
 ***
 
