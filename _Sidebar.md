@@ -21,7 +21,7 @@
 
 ***
 
-**Code and build**
+**Coding and building**
 
 - Code repositories
     - [Folder Structure](Folder-Structure)
