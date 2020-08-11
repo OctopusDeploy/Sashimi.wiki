@@ -25,4 +25,4 @@
 
 - Code repositories
     - [Folder Structure](Folder-Structure)
-    - [TeamCity Template](TeamCity-Template)
+- [TeamCity Template](TeamCity-Template)
