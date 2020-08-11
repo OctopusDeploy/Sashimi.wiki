@@ -27,3 +27,4 @@
 - Code repositories
     - [Folder Structure](Folder-Structure)
 - [TeamCity Template](TeamCity-Template)
+- [Testing Guideliines](Testing-Guidelines)
