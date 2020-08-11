@@ -1,6 +1,6 @@
 - [Home](Home)
 - [Getting Started](Getting-Started)
-- Extending the data model
+- [Extending the data model](Data-Extension)
     - [Account Types](Account-Types)
     - [Deployment Target Types](Deployment-Target-Types)
     - [Feed Types](Feed-Types)
