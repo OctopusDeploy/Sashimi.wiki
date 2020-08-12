@@ -1,9 +1,6 @@
 ## Background
-One of the benefits of Project-Modularity/Sashimi is that we can build and test each modules’ steps/actions separately. 
-The challenge lies in having enough tests to ensure that the system works end-to-end when integrated. 
+One of the benefits of Project-Modularity/Sashimi is that we can build and test each modules’ steps/actions separately. Ideally all of the tests would live inside Sashimi - and we would like to get there. The current challenge lies in having enough tests to ensure that the system works end-to-end when integrated (we have some gaps in our ability to test certain parts outside of Server, these are listed below). 
 In short, we want to have the [highest confidence with the least cost](https://octopusdeploy.slack.com/archives/CG46T4HGB/p1595893502235800?thread_ts=1595892061.233200&cid=CG46T4HGB). 
-
-Jump straight to the end for the guidelines.
 
 ## Testing Steps/Actions
 There are 3 places where tests can be written: *Calamari*, *Sashimi* and *Server E2E*. The cost/benefits of each are listed below:
@@ -44,3 +41,8 @@ With those trade-off's and consideration in mind, we should do the following for
 - Write 1 E2E Test that uses package/tools to verify that this Module functions end-to-end (happy path)
 - Write remaining tests in Sashimi
   - If the corresponding Calamari project doesn’t run under NetCore and there’s a strong need to debug Calamari, then write the tests in Calamari
+
+## Gaps To Fill
+Currently these aren't tested inside Sashimi due to lack of testing infrastructure to mimic what the server does (unit tests are only likely to ensure that things "work as coded"):
+- Variable contribution/expansion (need a deployment pipeline)
+- API resource mapping
