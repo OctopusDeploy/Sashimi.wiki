@@ -46,3 +46,4 @@ With those trade-off's and consideration in mind, we should do the following for
 Currently these aren't tested inside Sashimi due to lack of testing infrastructure to mimic what the server does (unit tests are only likely to ensure that things "work as coded"):
 - Variable contribution/expansion (need a deployment pipeline)
 - API resource mapping
+- We need some framework to exercise `IAccountTypeProvider` and `IDeploymentTargetProvider` and check the values they return
