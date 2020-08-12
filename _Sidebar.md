@@ -19,7 +19,7 @@
 - [Custom Endpoints](Custom-Endpoints)
 - [Action Handlers](Action-Handlers)
 - [Well Known Variables](Well-Known-Variables)
-- [Outstanding Items Until Complete Modularity](Outstanding-Items-Until-Full-Modularity)
+- [Outstanding Items Until Full Modularity](Outstanding-Items-Until-Full-Modularity)
 ***
 
 **Coding and building**
