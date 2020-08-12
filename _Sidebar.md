@@ -26,5 +26,6 @@
 
 - Code repositories
     - [Folder Structure](Folder-Structure)
+    - [Converting an Existing Step](Converting-an-Existing-Step)
 - [TeamCity Template](TeamCity-Template)
 - [Testing Guideliines](Testing-Guidelines)
