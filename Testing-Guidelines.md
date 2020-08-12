@@ -39,11 +39,13 @@ The drawback is that the E2E tests takes at least a minute to spool up the test 
 With those trade-off's and consideration in mind, we should do the following for each Calamari flavour/project:
 
 - Write 1 E2E Test that uses package/tools to verify that this Module functions end-to-end (happy path)
+- Any dynamic infrastructure (service message handling) needs to be tested E2E
 - Write remaining tests in Sashimi
   - If the corresponding Calamari project doesn’t run under NetCore and there’s a strong need to debug Calamari, then write the tests in Calamari
 
-## Gaps To Fill
+## Missing Gaps
 Currently these aren't tested inside Sashimi due to lack of testing infrastructure to mimic what the server does (unit tests are only likely to ensure that things "work as coded"):
 - Variable contribution/expansion (need a deployment pipeline)
 - API resource mapping
 - We need some framework to exercise `IAccountTypeProvider` and `IDeploymentTargetProvider` and check the values they return
+  - This includes dynamic infrastructure (service message handling)
