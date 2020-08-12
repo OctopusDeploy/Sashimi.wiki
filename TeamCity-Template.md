@@ -38,17 +38,15 @@ The Sashimi and Calamari tests are run in 2 separate steps
 ![image](https://user-images.githubusercontent.com/2888279/89972172-75f3a000-dca0-11ea-981f-f3939f7a9c5c.png)
 
 ### Test runtime groups
-The groups are Mono, NetCore and Windows NetFx. They override the dotnet_runtime and the test case filter parameters for the whole group. The NetCore group defaults to Linux, with the Windows and Mac builds overriding the runtime again.
+The groups are `Mono`, `NetCore` and `Windows NetFx`. They override the `dotnet_runtime` and the test case filter parameters for the whole group. The `NetCore` group defaults to Linux, with the Windows and Mac builds overriding the runtime again. Note that Windows 2012 doesn't support `NetCore`, so it doesn't run the Sashimi tests.
 
 ![image](https://user-images.githubusercontent.com/2888279/89972241-ab988900-dca0-11ea-8e68-807f0653528d.png)
 
 ### Setting up a new build for a new repository
-Follow these instructions to set up builds for a new Sashimi repo, using AzureWebApp as an example:
-Once repo is created, copy the template and name it Sashimi.AzureWebApp
-Change the “CalamariFlavour” parameter to AzureWebApp - this sets the repo & packages
-For flavours that only run on certain platforms, delete the ones that are not applicable (Mono/Linux/Windows) 
-WebApp only runs on Windows, so delete the Mono and Netcore projects, also delete the Windows 2008 build configuration since it only runs net40
-Delete any references to the deleted projects in the Chain: Build and test and publish to Feedz.io build
-If your don’t have Calamari tests, then go to the DotNet and Mono build templates, and disable the CalamariTests build dependency (the one that copies into CalamariTests) as well as the Run Calamari Tests step
+Follow these instructions to set up builds for a new Sashimi repo, using `AzureWebApp` as an example:
+1. Once repo is created, copy the [template](https://build.octopushq.com/admin/editProject.html?projectId=OctopusDeploy_LIbraries_Sashimi_SashimiWOnlyNet452Template) and name it `Sashimi.AzureWebApp`
+1. Change the “CalamariFlavour” [parameter](https://build.octopushq.com/admin/editProject.html?projectId=OctopusDeploy_LIbraries_Sashimi_SashimiWOnlyNet452Template&tab=projectParams) to `AzureWebApp` - this sets the repository & packages
+1. For flavours that only run on certain platforms, delete the ones that are not applicable (`Mono`/`Linux`/`Windows`) (WebApp only runs on Windows, so delete the `Mono` and `Netcore` projects, also delete the Windows 2008 build configuration since it only runs `net40`)
+1. Delete any references to the deleted projects in the [Chain: Build and test and publish to Feedz.io](https://build.octopushq.com/admin/editDependencies.html?id=buildType:OctopusDeploy_LIbraries_Sashimi_SashimiWOnlyNet452Template_ChainBuildAndTestAndPublishToFeedzIo) build
 
 Note: you shouldn’t need to change parameters on the individual build configurations often, most of the parameters are specified on the project that contains the group of similar build configurations
