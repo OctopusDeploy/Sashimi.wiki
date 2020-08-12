@@ -1,5 +1,6 @@
 There are still outstanding problems we have to solve until Sashimi is truly modular:
 ### Ability to contribute UI
+We're still in the process of researching the best way to do this.
 
 ### Upgrading persisted documents (migration)
 
