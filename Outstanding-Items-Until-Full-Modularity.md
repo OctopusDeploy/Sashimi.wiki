@@ -16,3 +16,6 @@ It would look something like https://github.com/OctopusDeploy/OctopusDeploy/pull
 
 ### DeploymentProcess.RelatedDocuments
 The deployment process looks at Azure variables on the step to detect where there an account involved (`DeploymentActionExtensions.RequiresAccount()`). To inject this behaviour requires splitting `IActionHandler` as well as using `Nevermore` hooks to implement related documents.
+
+### UI Intellisense for custom script functions
+The function names to create accounts/targets is hardcoded in the UI. These need to come from [Sashimi](https://github.com/OctopusDeploy/Sashimi/blob/master/source/Server.Contracts/ServiceMessages/IServiceMessageHandler.cs#L9).
