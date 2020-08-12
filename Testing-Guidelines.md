@@ -1,5 +1,3 @@
-# Sashimi Testing Guide
-
 ## Background
 One of the benefits of Project-Modularity/Sashimi is that we can build and test each modules’ steps/actions separately. 
 The challenge lies in having enough tests to ensure that the system works end-to-end when integrated. 
