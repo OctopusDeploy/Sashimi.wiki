@@ -3,6 +3,7 @@ There are still outstanding problems we have to solve until Sashimi is truly mod
 We're still in the process of researching the best way to do this.
 
 ### Upgrading persisted documents (migration)
+Sashimi module need a way to update the data/settings that get persisted. One way to do this is to version the settings, then Server can ask Sashimi to upgrade the setting in memory. Sashimi should not know about the concept of databases.
 
 ### Contributing well-known variables
 We basically have the infrastructure in place, just not used
