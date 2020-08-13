@@ -20,3 +20,6 @@ The deployment process looks at Azure variables on the step to detect where ther
 
 ### UI Intellisense for custom script functions
 The function names to create accounts/targets is hardcoded in the UI. These need to come from [Sashimi](https://github.com/OctopusDeploy/Sashimi/blob/master/source/Server.Contracts/ServiceMessages/IServiceMessageHandler.cs#L9).
+
+### EndpointResource.CommunicationStyle
+We need to change `CommunicationStyle` to a string and replace it with `DeploymentTargetType` so we can add new target types without updating the enum.
