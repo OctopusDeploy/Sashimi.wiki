@@ -18,3 +18,19 @@ You should end up with something like this:
 1. Change the `Convention`’s to the corresponding behaviours depending on where they should hook in. The conversion should consist of basically method signature changes. Return `this.CompletedTask()` at the end of the `Execute()` method in each `Behaviour` (this is important for compatibility across dotnet versions)
 1. If the command takes in command line arguments, grab them from variables instead
 1. Write tests in the Sashimi test project, this will test the interaction between the action handler and Calamari. Fallback to testing from Calamari if this is not possible
+
+### Testing the Step End-to-End
+For end-to-end testing of the action handlers and command, we leverage [ActionHandlerTestBuilder](https://github.com/OctopusDeploy/Sashimi/blob/master/source/Sashimi.Tests.Shared/Server/ActionHandlerTestBuilder.cs). This will invoke Calamari out-of-process on Teamcity and run in-process locally by default. You can override this by setting the environment variables in [TestCalamariCommandBuilder](https://github.com/OctopusDeploy/Sashimi/blob/a773efd888f01e1cc14435883c3ca764f1ef4a61/source/Sashimi.Tests.Shared/Server/TestCalamariCommandBuilder.cs).
+
+You call `ActionHandlerTestBuilder` like this: 
+```
+ActionHandlerTestBuilder.CreateAsync<THandler, TProgram>()
+   .WithArrange(context =>
+   {
+      context.Variables.Add(SpecialVariables.Action.AzureResourceGroup.ResourceGroupDeploymentMode, "Complete");
+      ...
+   })
+   .Execute();
+```
+
+Examples can be found [here](https://github.com/OctopusDeploy/Sashimi.AzureResourceGroup/blob/main/source/Sashimi.Tests/AzureResourceGroupActionHandlerFixture.cs#L64) and [here](https://github.com/OctopusDeploy/Sashimi.AzureWebApp/blob/main/source/Sashimi.Tests/DeployAzureWebCommandFixture.cs#L100).
