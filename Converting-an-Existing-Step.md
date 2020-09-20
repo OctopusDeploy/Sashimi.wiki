@@ -41,3 +41,6 @@ Examples can be found [here](https://github.com/OctopusDeploy/Sashimi.AzureResou
 - It's imperative that you understand how the technology (like Azure Cloud Service) for the step works when converting, otherwise you won't know how to test for regressions.
 - Invest the time to set up environments to regression test all configurations, otherwise it'll come back to bite you (SF + Azure AD)
 - Sanity check Calamari package contents to ensure we haven't missed including 3rd party tools (like F#)
+- When adding tests (existing coverage is likely to be minimal, remember to:
+  - Cover negative cases as well as positive cases (failing at the right time is also important)
+  - Consider whether you need to test re-deployments/upgrades vs new deployments
