@@ -34,3 +34,10 @@ ActionHandlerTestBuilder.CreateAsync<THandler, TProgram>()
 ```
 
 Examples can be found [here](https://github.com/OctopusDeploy/Sashimi.AzureResourceGroup/blob/main/source/Sashimi.Tests/AzureResourceGroupActionHandlerFixture.cs#L64) and [here](https://github.com/OctopusDeploy/Sashimi.AzureWebApp/blob/main/source/Sashimi.Tests/DeployAzureWebCommandFixture.cs#L100).
+
+### Things to Watch Out For
+
+- Don't bump versions of libraries/dependencies during the move, any version changes should be done intentionally as they can easily cause regressions
+- It's imperative that you understand how the technology (like Azure Cloud Service) for the step works when converting, otherwise you won't know how to test for regressions.
+- Invest the time to set up environments to regression test all configurations, otherwise it'll come back to bite you (SF + Azure AD)
+- Sanity check Calamari package contents to ensure we haven't missed including 3rd party tools (like F#)
